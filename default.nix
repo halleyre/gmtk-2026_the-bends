@@ -1,5 +1,5 @@
 {
-  pkgs ? import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/ac5c47a.tar.gz") {},
+  pkgs ? import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/708ff47.tar.gz") {},
 }:
 with pkgs;
 mkShell {
